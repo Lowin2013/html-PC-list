@@ -1,0 +1,51 @@
+body {
+  background-color: blue;
+}
+
+h1 {
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+  border-style: double;
+  border-color: pink;
+  border-width: thick;
+  justify-content: center;
+}
+
+h2 {
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+
+}
+
+p {
+  color: mintcream;
+  font-size: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  border-style: dashed;
+  justify-content: center;
+  text-align: center;
+}
+
+img {
+  border: 5px groove red;
+  display: block; 
+  max-width: 100%;
+  height: auto;
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+a:link, a:visited {
+  color: antiquewhite;
+  font-size: 20px;
+  text-decoration: none;
+  display: flex;           
+  justify-content: center;
+}
+
+a:hover {
+  font-size: 30px;
+}

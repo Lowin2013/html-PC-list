@@ -1,0 +1,50 @@
+a:link, a:visited {
+  color: white;
+}
+a:hover {
+  font-size: 20px;
+  color: mintcream;
+}
+body {
+  background-color: blue;
+}
+li {
+  color: white;
+}
+h1{
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+  border-style: double;
+  border-color: pink;
+  border-width: thick;
+  justify-content: center;
+}
+h2 {
+  display: flex;
+  flex-wrap: wrap;
+  color: mintcream;
+}
+p {
+  color: mintcream;
+  font-size: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  border-style: dashed;
+}
+img {
+  border-style: groove;
+  border-color: red;
+  border-width: 5px;
+}
+ul {
+  border-style: dashed;
+  color: aliceblue
+}
+
+.home {
+  font-size: 20px;
+}
+.home a:hover {
+  font-size: 30px;
+}

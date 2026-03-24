@@ -1,0 +1,156 @@
+body {
+  background-color: blue;
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  margin: 0;
+  padding: 20px;
+}
+
+
+h1, h2, about, names, a {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: mintcream;
+  border: thick double pink;
+  text-align: center;
+  width: fit-content;
+}
+
+img {
+  border: 5px groove red;
+  max-width: 100%;
+  height: auto;
+
+  margin-top: 40px; 
+  margin-bottom: 40px;
+}
+
+
+h2, about, names, a {
+  align-self: flex-start; 
+  width: 100%;
+}
+
+h2 {
+  color: mintcream;
+}
+
+about, names {
+  color: mintcream;
+  font-size: 18px;
+  border-style: dashed;
+  display: block; 
+}
+
+/* ANCHOR STYLE */
+a:link, a:visited {
+  color: antiquewhite;
+  font-size: 20px;
+  text-decoration: underline; 
+}
+
+a:hover {
+  font-size: 30px;
+}
+body {
+  background-color: blue;
+ 
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  gap: 20px;
+  margin: 0;
+  padding: 20px;
+}
+
+
+h1 {
+  color: mintcream;
+  border: thick double pink;
+  text-align: center;
+  width: fit-content; 
+}
+
+img {
+  border: 5px groove red;
+  max-width: 100%;
+  height: auto;
+}
+
+
+h2, about, names, a {
+  align-self: flex-start; 
+  width: 80%;
+}
+
+h2 {
+  color: mintcream;
+  margin-top: 10px;
+}
+
+about, names {
+  color: mintcream;
+  font-size: 18px;
+  border-style: dashed;
+  padding: 10px;
+}
+
+a:link {
+  color: antiquewhite;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+a:hover {
+  font-size: 30px;
+}
+body {
+  background-color: blue;
+  
+  display: flex;
+  flex-direction: column; 
+  align-items: center;   
+  gap: 20px;            
+  margin: 0;
+  padding: 20px;
+}
+
+
+h1 {
+  color: mintcream;
+  border: thick double pink;
+  text-align: center; 
+}
+
+h2 {
+  color: mintcream;
+}
+
+about, names {
+  color: mintcream;
+  font-size: 18px;
+  border-style: dashed;
+  padding: 10px;
+  max-width: 80%;
+}
+
+img {
+  border: 5px groove red;
+  display: block; 
+  max-width: 100%;
+  height: auto;
+}
+
+a:link {
+  color: antiquewhite;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+a:hover {
+  font-size: 30px;
+}
